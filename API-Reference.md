@@ -75,3 +75,39 @@ interface ProcessObject {
   handle: number;              // Process handle (obtained via OpenProcess)
   modBaseAddr: number;         // Base address of the process's primary module (from MODULEENTRY32)
 }
+```
+*Defined in: [src/process.ts](https://github.com/JoShMiQueL/memoryprocess/blob/beta/src/process.ts)*
+
+---
+
+### `MemoryDataType` Type
+
+A string literal type representing the supported data types for memory operations.
+
+```typescript
+export type MemoryDataType =
+  | "byte" | "int8" | "char" // 8-bit signed
+  | "ubyte" | "uint8" | "uchar" // 8-bit unsigned
+  | "short" | "int16" // 16-bit signed
+  | "ushort" | "uint16" | "word" // 16-bit unsigned
+  | "int" | "int32" | "long" // 32-bit signed
+  | "uint" | "uint32" | "ulong" | "dword" // 32-bit unsigned
+  | "float" // 32-bit float
+  | "double" // 64-bit float
+  | "longlong" | "int64" // 64-bit signed (Uses BigInt internally)
+  | "ulonglong" | "uint64" // 64-bit unsigned (Uses BigInt internally)
+  | "bool" // 1 byte (0 or 1)
+  | "string" | "str"; // Null-terminated UTF-8 string
+```
+*Defined in: [src/memory.ts](https://github.com/JoShMiQueL/memoryprocess/blob/beta/src/memory.ts)*
+
+---
+
+### `MemoryValueType` Type
+
+Represents the possible JavaScript value types corresponding to `MemoryDataType` when writing memory.
+
+```typescript
+export type MemoryValueType = number | string | boolean;
+```
+*Defined in: [src/memory.ts](https://github.com/JoShMiQueL/memoryprocess/blob/beta/src/memory.ts)*
