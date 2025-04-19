@@ -19,6 +19,6 @@ This Wiki provides detailed documentation and usage examples for the `memoryproc
 
 ## Getting Started
 
-Please refer to the main project [README.md](https://github.com/JoShMiQueL/memoryprocess/README.md) for installation instructions and a basic overview.
+Please refer to the main project [README.md](https://github.com/JoShMiQueL/memoryprocess/blob/main/README.md) for installation instructions and a basic overview.
 
 Use the links above or the sidebar navigation (on GitHub) to explore the detailed documentation.
